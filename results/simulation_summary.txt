@@ -1,0 +1,9 @@
+=== Simulation Results on data/test.txt ===
+Total words in test set : 18285
+Original characters     : 114195
+
+Approach                  | DictSize | Substituted |  OrigChars |  AbbrChars |  Savings
+--------------------------+----------+-------------+------------+------------+---------
+1. Contraction            |     8360 |        6951 |     114195 |      91661 |   19.73%
+2. Truncation             |    10610 |        8389 |     114195 |      87302 |   23.55%
+3. Hybrid (Method 3)      |    10144 |        8208 |     114195 |      84114 |   26.34%
